@@ -1,0 +1,41 @@
+{
+  "name": "@dpm-tools/mcp-diff",
+  "version": "0.1.0",
+  "description": "MCP server with 6 unified-diff tools: diff, apply_patch, three_way_merge, compare_files, summarize_diff, structured_diff. Free, MIT.",
+  "type": "module",
+  "main": "src/index.ts",
+  "bin": {
+    "mcp-diff": "src/index.ts"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/index.ts",
+    "inspect": "npx @modelcontextprotocol/inspector node --experimental-strip-types src/index.ts"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "claude",
+    "diff",
+    "patch",
+    "merge",
+    "unified-diff",
+    "three-way-merge"
+  ],
+  "license": "MIT",
+  "author": "dpm (digital product mill)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jeffereychown-Max/mcp-diff"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "diff": "^7.0.0"
+  }
+}

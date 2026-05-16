@@ -1,0 +1,24 @@
+{
+  "manifest_version": "0.1",
+  "name": "@dpm-tools/mcp-diff",
+  "display_name": "Diff",
+  "version": "0.1.0",
+  "description": "6 unified-diff tools: diff text or files, apply patches, 3-way merge with conflict markers, summarize/parse patches, structured diff output.",
+  "long_description": "Focused diff/patch/merge trio that Claude/Cursor can actually use reliably. Existing forks are either too thin (just diff) or coupled to GitHub Gist + PNG rendering (over-engineered). Clean text-in / text-out, zero config.",
+  "author": {
+    "name": "dpm",
+    "url": "https://github.com/jeffereychown-Max/mcp-diff"
+  },
+  "license": "MIT",
+  "icon": "icon.png",
+  "categories": ["developer-tools", "utilities"],
+  "server": {
+    "type": "node",
+    "entry_point": "src/index.ts",
+    "mcp_config": {
+      "command": "node",
+      "args": ["--experimental-strip-types", "src/index.ts"]
+    }
+  },
+  "tools_summary": "6 tools: diff, apply_patch, three_way_merge, compare_files, summarize_diff, structured_diff. Built on the popular 'diff' npm package."
+}
